@@ -4,7 +4,7 @@
     "silver": 0.02,
     "platinum": 0,
     "palladium": 0,
-    "timestamp": "2026-11-25T22:52:22.917Z"
+    "timestamp": "2026-11-26T22:42:40.986Z"
   },
   "history": [
     {
@@ -1717,6 +1717,13 @@
     },
     {
       "date": "2026-11-25",
+      "gold": 0,
+      "silver": 0.02,
+      "platinum": 0,
+      "palladium": 0
+    },
+    {
+      "date": "2026-11-26",
       "gold": 0,
       "silver": 0.02,
       "platinum": 0,
